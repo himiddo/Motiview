@@ -1,0 +1,30 @@
+{
+  "name": "motiview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Digital Wellbeing Dashboard — BSc Software Engineering Dissertation Prototype",
+  "scripts": {
+    "test": "jest",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node --no-warnings scripts/seed.js",
+    "testdata": "node --no-warnings scripts/testdata.js",
+    "reset": "node -e \"const fs=require('fs');const p='data/motiview.db';if(fs.existsSync(p)){fs.unlinkSync(p);console.log('Database reset. Run npm run seed to repopulate.');}else{console.log('No database file found — nothing to reset.');}\""
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "jest": "^30.4.2",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4"
+  }
+}
